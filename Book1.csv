@@ -1,0 +1,17 @@
+title,author,publisher,yearStr,isbn,bookID,status
+The Great Gatsby,F. Scott Fitzgerald,Scribner,1925,9.78E+12,B001,Borrowed
+1984,George Orwell,Harcourt,1949,9.78E+12,B002,Borrowed
+Pride and Prejudice,Jane Austen,T. Egerton,1813,9.78E+12,B005,Available
+War and Peace,Leo Tolstoy,The Russian Messenger,1869,9.78E+12,B010,Reserved
+Brave New World,Aldous Huxley,Chatto & Windus,1932,9.78E+12,B011,Reserved
+Moby-Dick,Herman Melville,Harper & Brothers,1851,9.78E+12,B012,Reserved
+Les Misérables,Victor Hugo,A. Lacroix,1862,9.78E+12,B013,Borrowed
+Crime and Punishment,Fyodor Dostoevsky,The Russian Messenger,1866,9.78E+12,B101,Borrowed
+Anna Karenina,Leo Tolstoy,The Russian Messenger,1877,9.78E+12,B102,Borrowed
+The Brothers Karamazov,Fyodor Dostoevsky,The Russian Messenger,1880,9.78E+12,B103,Borrowed
+The Odyssey,Homer,Ancient Greece,8th century BC,9.78E+12,B104,Borrowed
+The Iliad,Homer,Ancient Greece,8th century BC,9.78E+12,B105,Borrowed
+Madame Bovary,Gustave Flaubert,Michel Lévy Frères,1856,9.78E+12,B110,Reserved
+Ulysses,James Joyce,Shakespeare and Company,1922,9.78E+12,B111,Reserved
+The Divine Comedy,Dante Alighieri,Italy,1320,9.78E+12,B112,Reserved
+Dune,Frank Herbert,ACE\,1960,44555,B299,Reserved

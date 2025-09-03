@@ -1,0 +1,4 @@
+userid,password,book1ID,timestamp1,book2ID,timestamp2,book3ID,timestamp3,reserved1ID,reservedTimestamp1,reserved2ID,reservedTimestamp2,reserved3ID,reservedTimestamp3
+STU001,pass123,B002,1741348800,B001,1741624159,,,B010,1741348800,B299,1741626045,,
+STU002,pass456,,,,,,,B011,1741348800,B012,1741348800,,
+STU003,pass789,B013,1741348800,,,,,,,,,,
